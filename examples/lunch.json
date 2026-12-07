@@ -1,0 +1,15 @@
+{
+  "market": {
+    "carrots": {"unit": "kg", "pack": "1.5", "yield_percent": "80", "pack_cost_minor": 320, "stock_raw": "0.25"},
+    "yogurt": {"unit": "g", "pack": 450, "yield_percent": 100, "pack_cost_minor": 240}
+  },
+  "recipes": [
+    {"base_portions": 4, "portions": 18, "ingredients": [
+      {"name": "carrots", "quantity": 320, "unit": "g"},
+      {"name": "yogurt", "quantity": 70, "unit": "g"}
+    ]},
+    {"base_portions": 5, "portions": 10, "ingredients": [
+      {"name": "carrots", "quantity": 200, "unit": "g"}
+    ]}
+  ]
+}
